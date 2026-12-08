@@ -13,7 +13,7 @@ export function Hero() {
       {/* Único gradiente del sitio: un brillo tenue detrás de la ficha. */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 top-0 h-[38rem] bg-[radial-gradient(ellipse_at_30%_40%,color-mix(in_oklab,var(--color-shield)_14%,transparent),transparent_65%)]"
+        className="pointer-events-none absolute inset-x-0 top-0 h-152 bg-[radial-gradient(ellipse_at_30%_40%,color-mix(in_oklab,var(--color-shield)_14%,transparent),transparent_65%)]"
       />
       <Container className="relative">
         <HudFrame animated size="1.75rem" color="var(--color-shield)" className="p-6 sm:p-10 lg:p-14">
