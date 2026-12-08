@@ -1,8 +1,7 @@
 import type { Project } from './types'
 
 /**
- * Tus proyectos personales. Mientras la lista esté vacía, la sección muestra un
- * estado vacío con enlace a GitHub. Ejemplo de entrada:
+ * Ejemplo de entrada:
  *
  * {
  *   id: 'mi-app',

@@ -1,8 +1,7 @@
 import type { Profile } from './types'
 
-// TODO: reemplaza los valores marcados con TODO por tus datos reales.
 export const profile: Profile = {
-  name: 'Michael Bravo Manyari', // TODO
+  name: 'Michael Bravo Manyari',
   role: { es: 'Desarrollador Android', en: 'Android Developer' },
   tagline: {
     es: 'Construyo aplicaciones Android con Kotlin y Jetpack Compose, y los servicios backend y web que las acompañan.',
@@ -19,8 +18,8 @@ export const profile: Profile = {
     ],
   },
   mainStack: ['Kotlin', 'Jetpack Compose', 'Node.js', 'React'],
-  email: 'bravomanyarimichael@gmail.com', // TODO
-  location: { es: 'Lima, Perú', en: 'Lima, Peru'}, // TODO opcional: { es: 'Ciudad, País', en: 'City, Country' }
+  email: 'bravomanyarimichael@gmail.com',
+  location: { es: 'Lima, Perú', en: 'Lima, Peru'},
   available: true,
-  resumeUrl: undefined, // TODO opcional: coloca cv.pdf en /public y usa '/cv.pdf'
+  resumeUrl: undefined,
 }

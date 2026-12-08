@@ -1,6 +1,5 @@
 import type { SkillGroup } from './types'
 
-// Ajusta los niveles si alguno no refleja tu experiencia real.
 export const skillGroups: SkillGroup[] = [
   {
     id: 'android',
